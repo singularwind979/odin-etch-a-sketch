@@ -28,32 +28,61 @@
 </head>
 
 <body>
-  <!-- Header: site identity and primary navigation -->
   <header>
-    <nav>
-      <ul class="nav">
-        <li><a>Home</a></li>
-        <li><a>About</a></li>
-        <li><a>Contact</a></li>
-      </ul>
-    </nav>
+    <h1 class="title">Etch A Sketch</h1>
   </header>
 
-  <!-- Main: the page's primary content landmark -->
   <main>
-    <!-- Intro: the single <h1> for the page lives here -->
-    <section>
-      <h1>Your page heading here!</h1>
+    <section id="settings">
+      <h2 class="title">Settings</h2>
+      <fieldset id="colors">
+        <legend class="field">COLOR</legend>
+        <div class="set">
+          <label for="canvas-color">Canvas:</label>
+          <input type="color" id="canvas-color" name="canvas-color" value="#FFFFFF">
+        </div>
+        <div class="set">
+          <label for="brush-color">Brush:</label>
+          <input type="color" id="brush-color" name="brush-color" value="#000000">
+        </div>
+      </fieldset>
+      <fieldset id="modes">
+        <legend class="field">MODE</legend>
+        <div class="set">
+          <label for="simple-mode">Simple Mode</label>
+          <input type="radio" id="simple-mode" name="mode" value="simple" checked>
+        </div>
+        <div class="set">
+          <label for="rainbow-mode">Rainbow Mode</label>
+          <input type="radio" id="rainbow-mode" name="mode" value="rainbow">
+        </div>
+        <div class="set">
+          <label for="darken-mode">Darken Mode</label>
+          <input type="radio" id="darken-mode" name="mode" value="darken">
+        </div>
+        <div class="set">
+          <label for="lighten-mode">Lighten Mode</label>
+          <input type="radio" id="lighten-mode" name="mode" value="lighten">
+        </div>
+      </fieldset>
+      <fieldset id="sizes">
+        <legend class="field">SIZE</legend>
+        <div class="set">
+          <label for="canvas-size">Canvas:</label>
+          <input type="range" id="canvas-size" name="canvas-size" value="16" min="1" max="64">
+        </div>
+        <div class="set">
+          <label for="brush-size">Brush:</label>
+          <input type="range" id="brush-size" name="brush-size" value="4" min="1" max="16">
+        </div>
+      </fieldset>
     </section>
 
-    <!-- A themed block. -->
-    <section>
-      <h2>Section title</h2>
-      <p>Replace with your content.</p>
+    <section id="canvas">
+      <div class="container"></div>
     </section>
   </main>
 
-  <!-- Footer: site-level information -->
   <footer>
     <p>&copy; <time datetime="2026">2026</time> Singularwind</p>
   </footer>
