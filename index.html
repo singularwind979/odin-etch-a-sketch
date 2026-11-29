@@ -30,62 +30,62 @@
 
 <body class="flex flex-col g-5 p-4">
   <header class="flex cells-main-center">
-    <h1 class="title">Etch A Sketch</h1>
+    <h1 class="title font-reading font-5 font-light text-center">Etch A Sketch</h1>
   </header>
 
   <main class="flex flex-row items-cross-start cells-main-center g-6 flexweight-1">
     <div class="grid grid-cols-3 g-4">
     <section id="settings" class="gridline-col-1-2 flex flex-col items-cross-center cells-main-start g-4">
       <div class="flex flex-col cells-main-start flexweight-1 g-3 p-4 b-2 r-4 sh-3">
-        <h2 class="title flex cells-main-center">Settings</h2>
+        <h2 class="title flex cells-main-center font-reading font-3 font-italic">Settings</h2>
         <fieldset id="colors" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1">
-          <legend class="field p-x-1">COLOR</legend>
+          <legend class="field p-x-1 font-1 font-bold text-case-upper">COLOR</legend>
           <div class="set flex items-cross-center cells-main-spaced g-2 p-x-2 p-y-1">
-            <label class="fixed-size-x-4" for="canvas-color">Canvas</label>
+            <label class="fixed-size-x-4 font-2" for="canvas-color">Canvas</label>
             <input type="color" id="canvas-color" name="canvas-color" value="#FFFFFF">
           </div>
           <div class="set flex items-cross-center cells-main-spaced g-2 p-x-2 p-y-1">
-            <label class="fixed-size-x-4" for="brush-color">Brush</label>
+            <label class="fixed-size-x-4 font-2" for="brush-color">Brush</label>
             <input type="color" id="brush-color" name="brush-color" value="#000000">
           </div>
         </fieldset>
         <fieldset id="modes" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1">
-          <legend class="field p-x-1">MODE</legend>
+          <legend class="field p-x-1 font-1 font-bold text-case-upper">MODE</legend>
           <div class="grid grid-cols-2 g-3">
             <div class="set flex items-cross-center cells-main-start g-2 p-x-2 p-y-1">
-              <label class="fixed-size-x-4" for="simple-mode">Simple</label>
+              <label class="fixed-size-x-4 font-2" for="simple-mode">Simple</label>
               <input type="radio" id="simple-mode" name="mode" value="simple" checked>
             </div>
             <div class="set flex items-cross-center cells-main-start g-2 p-x-2 p-y-1">
-              <label class="fixed-size-x-4" for="eraser-mode">Eraser</label>
+              <label class="fixed-size-x-4 font-2" for="eraser-mode">Eraser</label>
               <input type="radio" id="eraser-mode" name="mode" value="eraser">
             </div>
             <div class="set flex items-cross-center cells-main-start g-2 p-x-2 p-y-1">
-              <label class="fixed-size-x-4" for="random-mode">Random</label>
+              <label class="fixed-size-x-4 font-2" for="random-mode">Random</label>
               <input type="radio" id="random-mode" name="mode" value="random">
             </div>
             <div class="set flex items-cross-center cells-main-start g-2 p-x-2 p-y-1">
-              <label class="fixed-size-x-4" for="rainbow-mode">Rainbow</label>
+              <label class="fixed-size-x-4 font-2" for="rainbow-mode">Rainbow</label>
               <input type="radio" id="rainbow-mode" name="mode" value="rainbow">
             </div>
             <div class="set flex items-cross-center cells-main-start g-2 p-x-2 p-y-1">
-              <label class="fixed-size-x-4" for="darken-mode">Darken</label>
+              <label class="fixed-size-x-4 font-2" for="darken-mode">Darken</label>
               <input type="radio" id="darken-mode" name="mode" value="darken">
             </div>
             <div class="set flex items-cross-center cells-main-start g-2 p-x-2 p-y-1">
-              <label class="fixed-size-x-4" for="lighten-mode">Lighten</label>
+              <label class="fixed-size-x-4 font-2" for="lighten-mode">Lighten</label>
               <input type="radio" id="lighten-mode" name="mode" value="lighten">
             </div>
           </div>
         </fieldset>
         <fieldset id="sizes" class="flex flex-col g-2 p-3 b-1 b-dotted r-3 sh-1">
-          <legend class="field p-x-1">SIZE</legend>
+          <legend class="field p-x-1 font-1 font-bold text-case-upper">SIZE</legend>
           <div class="set flex items-cross-center cells-main-spaced g-2 p-x-2 p-y-1">
-            <label class="fixed-size-x-4" for="canvas-size">Canvas</label>
+            <label class="fixed-size-x-4 font-2" for="canvas-size">Canvas</label>
             <input type="range" class="size-x-7" id="canvas-size" name="canvas-size" value="16" min="1" max="64">
           </div>
           <div class="set flex items-cross-center cells-main-spaced g-2 p-x-2 p-y-1">
-            <label class="fixed-size-x-4" for="brush-size">Brush</label>
+            <label class="fixed-size-x-4 font-2" for="brush-size">Brush</label>
             <input type="range" class="size-x-7" id="brush-size" name="brush-size" value="4" min="1" max="16">
           </div>
         </fieldset>
@@ -93,13 +93,13 @@
     </section>
 
     <section id="canvas" class="gridline-col-2-4 flex flex-col items-cross-center cells-main-start g-3 p-4 b-2 r-4 sh-3">
-      <h2 class="title">Canvas</h2>
+      <h2 class="title font-reading font-3 font-italic">Canvas</h2>
       <div class="container size-x-10 ratio-1x1 b-1 b-dashed r-3 sh-1"></div>
     </section>
     </div>
   </main>
 
-  <footer class="flex cells-main-center">
+  <footer class="flex cells-main-center font-1 font-light font-italic">
     <p>&copy; <time datetime="2026">2026</time> Singularwind</p>
   </footer>
 </body>
